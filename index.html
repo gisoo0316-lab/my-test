@@ -7,22 +7,132 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="card">
-    <h1>와이지에스 분양전략연구소</h1>
-    <p class="subtitle">아파트 분양 현장 진단 및 전략 분석</p>
+  <div class="top-bar"></div>
 
-    <dl class="info">
-      <dt>현장명</dt>
-      <dd>광신프로그레스 고량동</dd>
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo"><span class="mark">YGS</span>와이지에스 분양전략연구소</a>
+      <nav class="links" id="navLinks">
+        <a href="#about">연구소 소개</a>
+        <a href="#services">주요 서비스</a>
+        <a href="#program">진단 프로그램</a>
+        <a href="#contact">상담 문의</a>
+        <a href="#program" class="nav-cta">진단 시작</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="메뉴 열기">☰</button>
+    </div>
+  </header>
 
-      <dt>지역</dt>
-      <dd>전북특별자치도 전주시 덕진구</dd>
-    </dl>
+  <section class="hero">
+    <div class="container">
+      <span class="eyebrow">부동산 분양 컨설팅</span>
+      <h1>28년 현장 경험이 만드는<br>정확한 분양 진단과 전략</h1>
+      <p class="lead">현장 데이터와 실전 경험을 바탕으로, 성공적인 분양을 위한 진단과 실행 전략을 제시합니다.</p>
+      <a href="#program" class="btn-primary">진단 프로그램 시작하기</a>
+    </div>
+  </section>
 
-    <button id="startBtn" type="button">분석 시작</button>
+  <section class="about" id="about">
+    <div class="container about-layout">
+      <div class="about-text">
+        <span class="eyebrow">연구소 소개</span>
+        <h2>28년 분양 현장 경험을 바탕으로 한 전문성</h2>
+        <p class="section-desc">오랜 시간 현장에서 쌓아온 노하우와 데이터 분석을 결합해, 신뢰할 수 있는 진단과 전략을 제공합니다.</p>
+        <div class="stat-grid">
+          <div class="stat-card">
+            <div class="num"><span>28</span>년</div>
+            <p>아파트 분양 현장 실무 경험</p>
+          </div>
+          <div class="stat-card">
+            <div class="num">데이터 기반</div>
+            <p>현장·입지·경쟁 단지 분석을 통한 객관적 진단</p>
+          </div>
+          <div class="stat-card">
+            <div class="num">실행력</div>
+            <p>제안에서 끝나지 않는 현장 실행대행까지</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-panel">
+        <span class="panel-label">YGS</span>
+        <p class="panel-quote">현장을 분석하고<br>시장을 읽는<br>분양 전문 파트너</p>
+      </div>
+    </div>
+  </section>
 
-    <p id="message" class="message" hidden></p>
-  </main>
+  <section class="services" id="services">
+    <div class="container">
+      <span class="eyebrow">주요 서비스</span>
+      <h2>분양의 전 과정을 함께합니다</h2>
+      <p class="section-desc">진단부터 전략, 실행까지 — 단계별로 필요한 전문 서비스를 제공합니다.</p>
+      <div class="service-grid">
+        <div class="service-card">
+          <span class="service-num">01</span>
+          <h3>현장 진단보고서</h3>
+          <p>입지, 경쟁 단지, 시장 상황을 분석해 현장의 강점과 리스크를 진단합니다.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-num">02</span>
+          <h3>분양전략 제안서</h3>
+          <p>핵심 타깃, 홍보 메시지, 상담 논리, 가격·타이밍 전략을 제안합니다.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-num">03</span>
+          <h3>실행대행</h3>
+          <p>홍보 콘텐츠, 상담자료, 영업교육 등 현장 실행을 직접 대행합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="program" id="program">
+    <div class="container" style="text-align:center;">
+      <span class="eyebrow">진단 프로그램</span>
+      <h2>현장 진단, 지금 바로 시작하세요</h2>
+      <p class="section-desc" style="margin-left:auto;margin-right:auto;">현장명과 지역을 입력하시면 진단 분석을 시작합니다.</p>
+      <div class="program-card">
+        <div class="field">
+          <label for="siteName">현장명</label>
+          <input id="siteName" type="text" placeholder="예: 광신프로그레스 고량동" value="광신프로그레스 고량동" />
+        </div>
+        <div class="field">
+          <label for="siteRegion">지역</label>
+          <input id="siteRegion" type="text" placeholder="예: 전북특별자치도 전주시 덕진구" value="전북특별자치도 전주시 덕진구" />
+        </div>
+        <button id="startBtn" type="button" class="btn-primary">분석 시작</button>
+        <p id="message" class="message" hidden></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <span class="eyebrow">상담 문의</span>
+      <h2>분양 현장 진단이 필요하신가요?</h2>
+      <p class="section-desc">언제든 편하게 문의해 주세요. 현장 상황에 맞는 진단과 전략을 안내해 드립니다.</p>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <span class="label">전화 상담</span>
+          <strong>063-123-4567</strong>
+          <span class="sub">평일 09:00 - 18:00</span>
+        </div>
+        <div class="contact-card">
+          <span class="label">이메일 상담</span>
+          <strong>ygs@ygs-research.com</strong>
+          <span class="sub">빠른 답변을 드리겠습니다</span>
+        </div>
+        <a href="#program" class="btn-primary contact-cta">상담 신청하기</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="logo"><span class="mark">YGS</span>와이지에스 분양전략연구소</div>
+      <p>전북특별자치도 전주시 덕진구 | Tel. 063-123-4567 | Email. ygs@ygs-research.com</p>
+      <p>© 2026 와이지에스 분양전략연구소. All rights reserved.</p>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
 </body>
