@@ -69,3 +69,13 @@ button {
 button:hover {
   background: #2c3f6b;
 }
+
+.message {
+  margin: 16px 0 0;
+  padding: 12px;
+  background: #eef6ee;
+  color: #256029;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+}

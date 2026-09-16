@@ -1,3 +1,5 @@
 document.getElementById("startBtn").addEventListener("click", function () {
-  alert("분석 화면은 다음 단계에서 만들 예정입니다.");
+  var message = document.getElementById("message");
+  message.textContent = "현장 진단을 시작합니다.";
+  message.hidden = false;
 });
